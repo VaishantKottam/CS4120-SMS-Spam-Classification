@@ -13,7 +13,7 @@ spam_words = {
     "voucher", "unsubscribe"
 }
 
-# Predict spam if a message contains a spam keyword
+
 def predict(message):
     words = re.findall(r"\b\w+\b", message.lower())
 

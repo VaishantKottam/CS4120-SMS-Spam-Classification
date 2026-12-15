@@ -28,7 +28,7 @@ def evaluate(name, predictions, training_time, prediction_time):
     print("Prediction time:", prediction_time)
 
 
-# Model 1: Keyword-based classifier
+# Keyword-based classifier
 spam_words = {
     "free", "win", "winner", "prize", "claim",
     "urgent", "cash", "reward", "offer", "guaranteed",
@@ -55,7 +55,7 @@ evaluate("Keyword-based classifier",
          predictions, 0, prediction_time)
 
 
-# Model 2: Naive Bayes
+# Naive Bayes
 vectorizer = CountVectorizer()
 
 start = time.perf_counter()
@@ -77,7 +77,7 @@ evaluate("Naive Bayes classifier",
          predictions, training_time, prediction_time)
 
 
-# Model 3: Feedforward neural network
+# Feedforward neural network
 class NeuralClassifier(nn.Module):
     def __init__(self, input_size):
         super().__init__()
@@ -136,7 +136,7 @@ evaluate("Feedforward Neural Network",
          predictions, training_time, prediction_time)
 
 
-# Error analysis for the neural network
+# for the error for the neural network
 errors = test.copy()
 errors["predicted"] = predictions
 

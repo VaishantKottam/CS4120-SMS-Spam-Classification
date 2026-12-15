@@ -27,7 +27,7 @@ class NeuralClassifier(nn.Module):
         return self.output(x)
 
 
-# Convert messages into word count vectors
+
 vectorizer = CountVectorizer()
 
 start = time.perf_counter()
@@ -50,7 +50,7 @@ loss_fcn = nn.CrossEntropyLoss()
 num_epochs = 10
 batch_size = 32
 
-# Train the model
+
 model.train()
 
 for epoch in range(num_epochs):
@@ -74,7 +74,7 @@ for epoch in range(num_epochs):
 
 training_time = time.perf_counter() - start
 
-# Make predictions on the validation set
+
 model.eval()
 
 start = time.perf_counter()
@@ -91,7 +91,7 @@ with torch.no_grad():
 
 prediction_time = time.perf_counter() - start
 
-# Evaluate the model
+
 print("Feedforward Neural Network")
 print("Accuracy:", accuracy_score(dev["label"], predictions))
 

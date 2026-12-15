@@ -4,21 +4,16 @@ from sklearn.model_selection import train_test_split
 df = pd.read_csv("SMSSpamCollection", sep="\t",
                  names=["label", "message"])
 
-# Normalize text
 df["message"] = df["message"].str.lower()
 df["message"] = df["message"].str.split().str.join(" ")
 
-# Remove messages with conflicting labels
 conflicts = df.groupby("message")["label"].transform("nunique")
 df = df[conflicts == 1]
 
-# Remove duplicate messages
 df = df.drop_duplicates(subset=["message"])
 
-# Convert labels to numbers
 df["label"] = df["label"].map({"ham": 0, "spam": 1})
 
-# Split into training, validation and test sets
 train, temp = train_test_split(
     df, test_size=0.2, random_state=42,
     stratify=df["label"]
