@@ -22,8 +22,6 @@ I used the UCI SMS Spam Collection dataset:
 
 https://archive.ics.uci.edu/dataset/228/sms+spam+collection
 
-Download and extract the SMSSpamCollection file into
-the project folder if it is not already present.
 
 ## Requirements
 
@@ -38,25 +36,23 @@ To install the required packages, run:
 
 First, explore and preprocess the dataset:
 
-python explore_data.py
-python preprocess.py
+    python explore_data.py
+    python preprocess.py
 
 Run the three models on the validation set:
 
-python keyword_model.py
-python naive_bayes.py
-python neural_model.py
+    python keyword_model.py
+    python naive_bayes.py
+    python neural_model.py
 
 To evaluate the models on the test set, run:
 
-python evaluate_models.py
+    python evaluate_models.py
 
 To generate the graphs, run:
 
-python plot_results.py
+    python plot_results.py
 
-The graphs are saved in the plots folder and are based
-on my recorded test results. Execution times may vary.
 
 ## Results
 
