@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+.DS_Store
+
+SMSSpamCollection
+train.csv
+dev.csv
+test.csv
